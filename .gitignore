@@ -1,0 +1,7 @@
+src/replacements/Finder/CoverFlowFinder/
+.DS_Store
+*.swp
+*.o
+*.obj
+result
+result-*
